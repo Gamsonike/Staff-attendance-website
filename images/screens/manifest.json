@@ -1,0 +1,425 @@
+{
+  "app_commit": "558e809",
+  "captured": "2026-11-29T20:24:45.612Z",
+  "note": "Fictional demo data (tools/demo-db.js). Re-run: cd tools && npm run capture",
+  "images": {
+    "phone-signin-light": {
+      "alt": "Phone sign-in screen asking for a Staff ID or phone number and a PIN",
+      "theme": "light",
+      "width": 390,
+      "height": 844,
+      "webp": [
+        {
+          "src": "images/screens/phone-signin-light-390.webp",
+          "w": 390,
+          "h": 844
+        },
+        {
+          "src": "images/screens/phone-signin-light-780.webp",
+          "w": 780,
+          "h": 1688
+        }
+      ],
+      "png": "images/screens/phone-signin-light.png"
+    },
+    "phone-confirm-light": {
+      "alt": "Phone screen confirming a successful sign-in with the time",
+      "theme": "light",
+      "width": 390,
+      "height": 844,
+      "webp": [
+        {
+          "src": "images/screens/phone-confirm-light-390.webp",
+          "w": 390,
+          "h": 844
+        },
+        {
+          "src": "images/screens/phone-confirm-light-780.webp",
+          "w": 780,
+          "h": 1688
+        }
+      ],
+      "png": "images/screens/phone-confirm-light.png"
+    },
+    "entrance-light": {
+      "alt": "Entrance display showing the rotating QR code and the 6-digit code that changes every 45 seconds",
+      "theme": "light",
+      "width": 590,
+      "height": 410,
+      "webp": [
+        {
+          "src": "images/screens/entrance-light-590.webp",
+          "w": 590,
+          "h": 410
+        },
+        {
+          "src": "images/screens/entrance-light-1180.webp",
+          "w": 1180,
+          "h": 820
+        }
+      ],
+      "png": "images/screens/entrance-light.png"
+    },
+    "dashboard-light": {
+      "alt": "Live attendance dashboard for a fictional company: present, absent, late and working-now counts, attendance ledger and charts",
+      "theme": "light",
+      "width": 720,
+      "height": 450,
+      "webp": [
+        {
+          "src": "images/screens/dashboard-light-720.webp",
+          "w": 720,
+          "h": 450
+        },
+        {
+          "src": "images/screens/dashboard-light-1440.webp",
+          "w": 1440,
+          "h": 900
+        }
+      ],
+      "png": "images/screens/dashboard-light.png"
+    },
+    "monthly-light": {
+      "alt": "Monthly report with days present, hours, late days, overtime and attendance percentage per person, with CSV, Excel and PDF download buttons",
+      "theme": "light",
+      "width": 720,
+      "height": 450,
+      "webp": [
+        {
+          "src": "images/screens/monthly-light-720.webp",
+          "w": 720,
+          "h": 450
+        },
+        {
+          "src": "images/screens/monthly-light-1440.webp",
+          "w": 1440,
+          "h": 900
+        }
+      ],
+      "png": "images/screens/monthly-light.png"
+    },
+    "staff-light": {
+      "alt": "Staff screen: add a person with Staff ID, role, department and shift, and the list of staff",
+      "theme": "light",
+      "width": 720,
+      "height": 450,
+      "webp": [
+        {
+          "src": "images/screens/staff-light-720.webp",
+          "w": 720,
+          "h": 450
+        },
+        {
+          "src": "images/screens/staff-light-1440.webp",
+          "w": 1440,
+          "h": 900
+        }
+      ],
+      "png": "images/screens/staff-light.png"
+    },
+    "departments-light": {
+      "alt": "Departments screen with optional working hours per department",
+      "theme": "light",
+      "width": 720,
+      "height": 450,
+      "webp": [
+        {
+          "src": "images/screens/departments-light-720.webp",
+          "w": 720,
+          "h": 450
+        },
+        {
+          "src": "images/screens/departments-light-1440.webp",
+          "w": 1440,
+          "h": 900
+        }
+      ],
+      "png": "images/screens/departments-light.png"
+    },
+    "roster-light": {
+      "alt": "Weekly roster showing who works which shift",
+      "theme": "light",
+      "width": 720,
+      "height": 450,
+      "webp": [
+        {
+          "src": "images/screens/roster-light-720.webp",
+          "w": 720,
+          "h": 450
+        },
+        {
+          "src": "images/screens/roster-light-1440.webp",
+          "w": 1440,
+          "h": 900
+        }
+      ],
+      "png": "images/screens/roster-light.png"
+    },
+    "corrections-light": {
+      "alt": "Corrections waiting for a decision, with the requested times and the reason",
+      "theme": "light",
+      "width": 720,
+      "height": 450,
+      "webp": [
+        {
+          "src": "images/screens/corrections-light-720.webp",
+          "w": 720,
+          "h": 450
+        },
+        {
+          "src": "images/screens/corrections-light-1440.webp",
+          "w": 1440,
+          "h": 900
+        }
+      ],
+      "png": "images/screens/corrections-light.png"
+    },
+    "audit-light": {
+      "alt": "Audit log listing who changed what and when, with filters",
+      "theme": "light",
+      "width": 720,
+      "height": 450,
+      "webp": [
+        {
+          "src": "images/screens/audit-light-720.webp",
+          "w": 720,
+          "h": 450
+        },
+        {
+          "src": "images/screens/audit-light-1440.webp",
+          "w": 1440,
+          "h": 900
+        }
+      ],
+      "png": "images/screens/audit-light.png"
+    },
+    "messages-light": {
+      "alt": "Messages screen where an admin manages the daily quotes, reflection questions and birthday wishes",
+      "theme": "light",
+      "width": 720,
+      "height": 450,
+      "webp": [
+        {
+          "src": "images/screens/messages-light-720.webp",
+          "w": 720,
+          "h": 450
+        },
+        {
+          "src": "images/screens/messages-light-1440.webp",
+          "w": 1440,
+          "h": 900
+        }
+      ],
+      "png": "images/screens/messages-light.png"
+    },
+    "phone-signin-dark": {
+      "alt": "Phone sign-in screen asking for a Staff ID or phone number and a PIN",
+      "theme": "dark",
+      "width": 390,
+      "height": 844,
+      "webp": [
+        {
+          "src": "images/screens/phone-signin-dark-390.webp",
+          "w": 390,
+          "h": 844
+        },
+        {
+          "src": "images/screens/phone-signin-dark-780.webp",
+          "w": 780,
+          "h": 1688
+        }
+      ],
+      "png": "images/screens/phone-signin-dark.png"
+    },
+    "phone-confirm-dark": {
+      "alt": "Phone screen confirming a successful sign-in with the time",
+      "theme": "dark",
+      "width": 390,
+      "height": 844,
+      "webp": [
+        {
+          "src": "images/screens/phone-confirm-dark-390.webp",
+          "w": 390,
+          "h": 844
+        },
+        {
+          "src": "images/screens/phone-confirm-dark-780.webp",
+          "w": 780,
+          "h": 1688
+        }
+      ],
+      "png": "images/screens/phone-confirm-dark.png"
+    },
+    "entrance-dark": {
+      "alt": "Entrance display showing the rotating QR code and the 6-digit code that changes every 45 seconds",
+      "theme": "dark",
+      "width": 590,
+      "height": 410,
+      "webp": [
+        {
+          "src": "images/screens/entrance-dark-590.webp",
+          "w": 590,
+          "h": 410
+        },
+        {
+          "src": "images/screens/entrance-dark-1180.webp",
+          "w": 1180,
+          "h": 820
+        }
+      ],
+      "png": "images/screens/entrance-dark.png"
+    },
+    "dashboard-dark": {
+      "alt": "Live attendance dashboard for a fictional company: present, absent, late and working-now counts, attendance ledger and charts",
+      "theme": "dark",
+      "width": 720,
+      "height": 450,
+      "webp": [
+        {
+          "src": "images/screens/dashboard-dark-720.webp",
+          "w": 720,
+          "h": 450
+        },
+        {
+          "src": "images/screens/dashboard-dark-1440.webp",
+          "w": 1440,
+          "h": 900
+        }
+      ],
+      "png": "images/screens/dashboard-dark.png"
+    },
+    "monthly-dark": {
+      "alt": "Monthly report with days present, hours, late days, overtime and attendance percentage per person, with CSV, Excel and PDF download buttons",
+      "theme": "dark",
+      "width": 720,
+      "height": 450,
+      "webp": [
+        {
+          "src": "images/screens/monthly-dark-720.webp",
+          "w": 720,
+          "h": 450
+        },
+        {
+          "src": "images/screens/monthly-dark-1440.webp",
+          "w": 1440,
+          "h": 900
+        }
+      ],
+      "png": "images/screens/monthly-dark.png"
+    },
+    "staff-dark": {
+      "alt": "Staff screen: add a person with Staff ID, role, department and shift, and the list of staff",
+      "theme": "dark",
+      "width": 720,
+      "height": 450,
+      "webp": [
+        {
+          "src": "images/screens/staff-dark-720.webp",
+          "w": 720,
+          "h": 450
+        },
+        {
+          "src": "images/screens/staff-dark-1440.webp",
+          "w": 1440,
+          "h": 900
+        }
+      ],
+      "png": "images/screens/staff-dark.png"
+    },
+    "departments-dark": {
+      "alt": "Departments screen with optional working hours per department",
+      "theme": "dark",
+      "width": 720,
+      "height": 450,
+      "webp": [
+        {
+          "src": "images/screens/departments-dark-720.webp",
+          "w": 720,
+          "h": 450
+        },
+        {
+          "src": "images/screens/departments-dark-1440.webp",
+          "w": 1440,
+          "h": 900
+        }
+      ],
+      "png": "images/screens/departments-dark.png"
+    },
+    "roster-dark": {
+      "alt": "Weekly roster showing who works which shift",
+      "theme": "dark",
+      "width": 720,
+      "height": 450,
+      "webp": [
+        {
+          "src": "images/screens/roster-dark-720.webp",
+          "w": 720,
+          "h": 450
+        },
+        {
+          "src": "images/screens/roster-dark-1440.webp",
+          "w": 1440,
+          "h": 900
+        }
+      ],
+      "png": "images/screens/roster-dark.png"
+    },
+    "corrections-dark": {
+      "alt": "Corrections waiting for a decision, with the requested times and the reason",
+      "theme": "dark",
+      "width": 720,
+      "height": 450,
+      "webp": [
+        {
+          "src": "images/screens/corrections-dark-720.webp",
+          "w": 720,
+          "h": 450
+        },
+        {
+          "src": "images/screens/corrections-dark-1440.webp",
+          "w": 1440,
+          "h": 900
+        }
+      ],
+      "png": "images/screens/corrections-dark.png"
+    },
+    "audit-dark": {
+      "alt": "Audit log listing who changed what and when, with filters",
+      "theme": "dark",
+      "width": 720,
+      "height": 450,
+      "webp": [
+        {
+          "src": "images/screens/audit-dark-720.webp",
+          "w": 720,
+          "h": 450
+        },
+        {
+          "src": "images/screens/audit-dark-1440.webp",
+          "w": 1440,
+          "h": 900
+        }
+      ],
+      "png": "images/screens/audit-dark.png"
+    },
+    "messages-dark": {
+      "alt": "Messages screen where an admin manages the daily quotes, reflection questions and birthday wishes",
+      "theme": "dark",
+      "width": 720,
+      "height": 450,
+      "webp": [
+        {
+          "src": "images/screens/messages-dark-720.webp",
+          "w": 720,
+          "h": 450
+        },
+        {
+          "src": "images/screens/messages-dark-1440.webp",
+          "w": 1440,
+          "h": 900
+        }
+      ],
+      "png": "images/screens/messages-dark.png"
+    }
+  }
+}

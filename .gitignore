@@ -1,0 +1,8 @@
+# tools: dependencies and scratch output (never deployed)
+tools/node_modules/
+tools/.out/
+# editor / OS
+.vscode/
+Thumbs.db
+desktop.ini
+.DS_Store

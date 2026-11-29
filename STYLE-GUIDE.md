@@ -2,21 +2,37 @@
 
 ## Tokens
 
-- Ice White `#F4F8FA`: backgrounds and surfaces.
-- Deep Teal `#0F3D47`: text, structure, dark sections and footer.
-- Soft Peach `#F59E7B`: calls to action and selective highlights.
-- Supporting tints: `#E1ECEF`, `#2B5A64`, `#E8875F`, `#FDE6DC`.
-- Plus Jakarta Sans for headings; Inter for body text, with system fallbacks.
-- Spacing follows a 4/8px rhythm; cards use 16–24px radii, thin teal borders and restrained shadows.
+The site uses the app's default brand colours (forest base `#0F3D2A`, olive-gold accent `#B3B349`) so the screenshots and the site look like one product. All values live at the top of `styles.css`.
+
+| Role | Light | Dark |
+|---|---|---|
+| Page | `#F4F6F0` | `#07140E` |
+| Card | `#FFFFFF` | `#0C1D15` |
+| Quiet panel | `#E9EEE6` | `#12281D` |
+| Text | `#12211A` | `#EAF2EC` |
+| Muted text | `#45574C` | `#A8BCAF` |
+| Links, focus ring | `#1A5632` | `#D4D47A` |
+| Primary button | `#1A5632`, white text | `#B3B349`, `#0B1A12` text |
+| Kicker text | `#5E5E10` | `#D4D47A` |
+| Hero and footer band (both themes) | `#0F3D2A` to `#0A2219`, text `#FFFFFF` / `#B6C8BC`, accent `#B3B349` | same |
+
+- In light theme, the olive-gold accent is a fill only, never text on a light background (it fails contrast).
+- Every text pair is at least 4.5:1, and borders and focus rings are at least 3:1. `tools/check-site.js` checks this; add any new pair there.
+- Font: Inter, self-hosted in `fonts/` (SIL Open Font License, `fonts/OFL.txt`). No fonts or scripts from other websites.
 
 ## Components
 
-- Primary button: peach pill, deep teal text, optional diagonal shimmer. Use a single shimmering action per viewport.
-- Secondary button: transparent pill with a deep teal outline; use the light variant on dark surfaces.
-- Cards: ice-white surface, teal-tinted border, generous padding, and subtle shadow.
-- Inputs: visible labels, 48px minimum height, teal borders and conspicuous focus states.
-- Motion: subtle reveal and button transitions; all nonessential animation respects reduced-motion preferences.
+- **Buttons.** Primary button: a filled pill. Outline button: a transparent pill with a 2px border. Minimum height 48px.
+- **Cards.** Card surface, 1px border, 18px radius.
+- **Warning card (`.card-warn`).** For limitations and draft notices.
+- **Device frames.** Laptop, phone and tablet frames are drawn in CSS (`.device-laptop`, `.device-phone`, `.device-tablet`) around the screenshots in `images/screens/`.
+- **Screenshot pairs.** Each screenshot appears twice, as `.shot-light` and `.shot-dark`, and only the one for the current theme is shown.
+- **Forms.** Visible labels, 48px fields and a clear focus ring.
+- **Motion.** Minimal, and switched off when the device asks for reduced motion.
 
-## Content
+## Content rules
 
-Sample customer names, logos, results and quotations are illustrative, not endorsements. Prices and currency conversions are placeholders. Do not publish compliance, availability, refund, integration, or customer claims until verified.
+- Only claim what `FEATURES.md` marks as **Built**. Features marked Partial or Not built are not mentioned as available.
+- State the limits honestly (see the Security section of the homepage).
+- Screenshots come only from the fictional demo database (`tools/demo-db.js`). Never use real names, numbers or client logos.
+- Prices are placeholders until decided. The legal pages are templates for a lawyer to review and stay `noindex` until they are approved.

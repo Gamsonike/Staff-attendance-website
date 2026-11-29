@@ -1,0 +1,15 @@
+{
+  "name": "site-tools",
+  "private": true,
+  "description": "Development tools for the marketing site: demo database and screenshot capture. Never deployed.",
+  "scripts": {
+    "demo-db": "node demo-db.js",
+    "capture": "node capture.js",
+    "assets": "node make-assets.js",
+    "config": "node apply-config.js",
+    "check": "node check-site.js"
+  },
+  "devDependencies": {
+    "playwright-core": "1.65.1"
+  }
+}

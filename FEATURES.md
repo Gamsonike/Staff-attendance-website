@@ -1,6 +1,6 @@
 # Verified feature inventory
 
-Source of truth: the app code at `C:\attendance` (branch `feature/premium-forest`, last commit `cb274e4`), read on 2026-11-29.
+Source of truth: the app code at `C:\attendance` , read on 2026-11-29 and re-checked the same evening against branch `feature/premium-ui`, commit `558e809`. Uncommitted work in progress (charts.js, tokens.css) is not counted.
 Every entry was checked against the code, not the README. `server.js:NNN` points to the line where the route or logic starts.
 The app's own test suite was run against an in-memory database: **396 passed, 0 failed, 1 skipped**.
 
@@ -57,7 +57,7 @@ Sidebar visibility is set in `public/app.js` (the `tabs` list):
 | **Exports** | Monthly or date-range report as CSV, Excel (.xlsx) or PDF. CSV cells are protected against spreadsheet formula injection. Excel and PDF carry the company logo, date range, department and when they were generated. Every Excel or PDF export is written to the audit log. | Manager (own dept), HR, admin | :573–594, `reports.js` (exceljs, pdfkit) | Built |
 | **Daily messages** | After sign-in, staff see a daily quote, a Monday message, a Friday "good news only" week summary and a monthly theme. After sign-out they can answer a reflection question that only they can see, deleted after a set period (default 180 days). Each type can be switched off. Works offline, with no outside services. | All (manage: admin) | `/api/inspiration` :902, `/api/reflection*` :913–934, `engagement.js` | Built |
 | **Birthdays** | Each person can set month and day only; the year is never stored. They get a birthday card. An optional banner tells their own department; it is off by default and each person can opt out. Birthdays are never shown on the entrance display or written to the audit log. | All (set own). HR and admin can see the list. | `/api/me/birthday` :935, `inspirationFor` :329 | Built |
-| **Branding** | An admin uploads a company logo (PNG/JPEG, up to 512 KB, used on Excel and PDF reports) and a sign-in page photo. | Admin | `/api/logo` :610, `/api/login-bg` :596 | **Partial**: there is no company-name setting in the app (it is read at :446 and :569 but nothing writes it) and no brand colour. |
+| **Branding** | An admin uploads a company logo (PNG/JPEG, up to 512 KB, used on Excel and PDF reports) and a sign-in page photo. An admin also picks **two brand colours** (accent and base); every colour of the app, sign-in page and entrance display is derived from them, and shades are adjusted automatically so text stays readable. | Admin | `/api/logo`, `/api/login-bg`, `PUT /api/brand` and `GET /brand.css` (server.js ~611–621), `brand.js`, `test/brand.test.js` | **Partial**: there is no company-name setting in the app (it is read for the authenticator label and report header, but nothing writes it). Logo, photo and brand colours: Built. |
 | **Health check** | `/healthz` returns `{"status":"ok"}` after a database check, for uptime monitors. | Public | :377 | Built |
 
 ## 3. Explicit checks you asked for
@@ -68,7 +68,7 @@ Sidebar visibility is set in `public/app.js` (the `tabs` list):
 | **Excel/PDF export** | `GET /api/report/xlsx` and `/api/report/pdf` (:584), built by `reports.js`. CSV is also available. | **Built** |
 | **Email notifications** | Late alert to the department's managers, a forgotten sign-out reminder, a "needs review" notice and a daily summary to managers, HR and admin. Mail is queued with retries and only goes to confirmed addresses (:151–240). **Off unless the server operator sets up SMTP**, and each alert starts switched off. | **Built (optional, needs SMTP)** |
 | **Self-service PIN reset** | "Forgot your PIN?" sends a 6-digit code to the person's confirmed email. The code lasts 15 minutes, works once and is rate-limited; a reset signs the person out everywhere (:827–856). **Only works when SMTP is set up and the person has a confirmed email**; otherwise an admin resets the PIN. | **Built (conditional)** |
-| **Brand-colour setting** | No such setting. Colours are fixed in `public/tokens.css` (README says "There is no brand-colour setting yet"). | **Not built** |
+| **Brand-colour setting** | Added in commit `cf250ca` (2026-11-29): Settings → Brand colours, accent and base, saved with `PUT /api/brand` (admin) and served as `/brand.css`. Contrast is enforced to WCAG 4.5:1 for text and 3:1 for other elements; status colours stay fixed. | **Built** |
 | **Multi-language** | English only. No translation files; `<html lang="en">`. Dates follow the browser's locale format. | **Not built** |
 | **API or integrations** | The app's JSON API exists only for its own screens and uses login cookies. There are no API keys or tokens, webhooks, SSO, payroll or HR system connectors, SMS, WhatsApp or push. The only ways to get data out are the CSV, Excel and PDF exports, plus `/healthz` for monitoring. | **Not built** |
 
@@ -107,11 +107,11 @@ Sidebar visibility is set in `public/app.js` (the `tabs` list):
 9. **Staff need their own smartphone** with a camera and browser. There is no shared-device or PIN-only check-in.
 10. **Email features need an SMTP server.** Without one there are no alerts and no self-service PIN reset.
 11. **English only.**
-12. **No company name or brand-colour setting** in the app yet.
+12. **No company-name setting** in the app yet (brand colours and logo can be set).
 
 ## 6. Notes for the next steps
 
 - `C:\attendance\Doc\*.png` holds old screenshots with real names (the app's `.gitignore` says so). **They will not be used.**
 - The real database `C:\attendance\attendance.db` and port 3000 will not be touched. The demo will use its own `DB_FILE` in a temp folder and another port.
 - The site folder `D:\Staff attendance website` **is not a git repository yet**, so a branch cannot be created until one exists.
-- No "Nova Wellness" text was found in the site files.
+- No text, logo or data from the brand you excluded was found in the site files.
