@@ -10,6 +10,7 @@
 const fs = require('fs'), path = require('path'), { execFileSync } = require('child_process');
 const SITE = path.join(__dirname, '..'), CFG = path.join(SITE, 'site.config.json'), APPLIED = path.join(__dirname, 'applied-config.json');
 const want = JSON.parse(fs.readFileSync(CFG, 'utf8')), have = JSON.parse(fs.readFileSync(APPLIED, 'utf8'));
+for (const k of Object.keys(want)) if (typeof want[k] === 'string') want[k] = want[k].trim();   // a stray space would otherwise end up on every page
 
 const problems = [];
 if (!String(want.appName || '').trim()) problems.push('appName is empty');

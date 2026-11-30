@@ -1,4 +1,4 @@
-/* [AppName] marketing site. Plain CSS, no framework. Colours follow the app's default brand (forest base #0F3D2A, olive-gold accent #B3B349).
+/* Presently marketing site. Plain CSS, no framework. Colours follow the app's default brand (forest base #0F3D2A, olive-gold accent #B3B349).
    Light theme in :root; dark theme when the visitor's device asks for it, or when they pick it with the theme button (html[data-theme]).
    Every text colour below meets 4.5:1 on the surfaces it is used on (checked by tools/check-site.js). */
 
@@ -225,3 +225,30 @@ input:focus-visible, select:focus-visible, textarea:focus-visible { outline: 3px
 .footer-grid .brand { color: var(--on-hero); margin-bottom: .8rem; }
 .footer-bottom { border-top: 1px solid #24402F; margin-top: 2rem; padding-top: 1.2rem; font-size: .85rem; }
 @media (max-width: 700px) { .footer-grid { grid-template-columns: 1fr; } }
+
+/* ---------- pricing page ---------- */
+.price-controls { display: flex; flex-wrap: wrap; justify-content: center; gap: 1rem; margin-top: 2rem; }
+.segmented { display: inline-flex; padding: 4px; border-radius: 999px; background: var(--surface); border: 1px solid var(--border); }
+.segmented button { min-height: 44px; padding: .5rem 1.1rem; border: 0; border-radius: 999px; background: transparent; color: var(--text); font: 600 .95rem/1.2 var(--font); cursor: pointer; }
+.segmented button[aria-pressed="true"] { background: var(--primary); color: var(--on-primary); }
+.segmented .save { font-size: .8rem; font-weight: 700; margin-left: .3rem; }
+.plans { align-items: stretch; }
+.plan { position: relative; display: flex; flex-direction: column; }
+.plan .check-list { margin: 1.2rem 0 1.5rem; padding-top: 1.2rem; border-top: 1px solid var(--border); }
+.plan .price { font-size: clamp(2.2rem, 1.8rem + 1.5vw, 3rem); font-weight: 800; line-height: 1.1; margin: 1rem 0 .3rem; letter-spacing: -.02em; }
+.plan .price .cur { font-size: 1rem; font-weight: 600; letter-spacing: 0; }
+.price-unit, .price-min { font-size: .9rem; color: var(--muted); margin: 0 0 .25rem; }
+.plan-cta { margin-top: auto; width: 100%; }
+.plan-note { font-size: .85rem; color: var(--muted); text-align: center; margin: .6rem 0 0; }
+.plan-featured { border: 2px solid var(--primary); }
+.plan-badge { position: absolute; top: -.85rem; right: 1.25rem; padding: .2rem .8rem; border-radius: 999px; background: var(--accent); color: #0B1A12; font-size: .8rem; font-weight: 700; }
+.price-footnote { text-align: center; font-size: .88rem; color: var(--muted); max-width: 48rem; margin: 2rem auto 0; }
+.included-links, .pricing-end { margin-top: 2rem; }
+.table-scroll { overflow-x: auto; margin-top: 2.5rem; border: 1px solid var(--border); border-radius: var(--radius); background: var(--surface); }
+.compare { width: 100%; min-width: 560px; border-collapse: collapse; }
+.compare th, .compare td { padding: .9rem 1.1rem; text-align: left; border-bottom: 1px solid var(--border); vertical-align: top; }
+.compare thead th { font-size: .85rem; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); }
+.compare tbody tr:last-child th, .compare tbody tr:last-child td { border-bottom: 0; }
+.compare tbody th { font-weight: 600; }
+.addon { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1.5rem; margin-top: 1.5rem; }
+.addon > div { max-width: 40rem; }

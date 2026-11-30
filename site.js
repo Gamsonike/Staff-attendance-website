@@ -1,4 +1,4 @@
-/* [AppName] marketing site: theme button, mobile menu and the demo request form. No tracking, no cookies, no outside requests.
+/* Presently marketing site: theme button, mobile menu and the demo request form. No tracking, no cookies, no outside requests.
    The theme choice is kept in this browser only (localStorage). The page works without this file. */
 (function () {
   'use strict';
@@ -49,6 +49,28 @@
       var to = form.getAttribute('data-to'), subject = 'Demo request: ' + (String(f.get('organisation') || '').trim() || 'new enquiry');
       window.location.href = 'mailto:' + to + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(lines.join('\n'));
       if (msg) msg.textContent = 'Your email app should open with your request ready to send. If it does not, email us at ' + to + '.';
+    });
+  }
+
+  // ---- pricing: monthly or annual (10 payments for 12 months), GHS or USD (illustrative GHS 12 = USD 1) ----
+  var controls = document.querySelector('.price-controls');
+  if (controls) {
+    var state = { billing: 'monthly', currency: 'GHS' }, RATE = 12;
+    var fmt = function (v, cur) { var r = Math.round(v * 100) / 100; return cur === 'USD' || r % 1 ? r.toFixed(2) : String(r); };
+    var render = function () {
+      document.querySelectorAll('.plans .amount').forEach(function (el) {
+        var v = +el.getAttribute('data-ghs'); if (state.billing === 'annual') v = v * 10 / 12; if (state.currency === 'USD') v = v / RATE;
+        el.textContent = fmt(v, state.currency);
+      });
+      document.querySelectorAll('.plans .cur').forEach(function (el) { el.textContent = state.currency; });
+      document.querySelectorAll('.plans .billed').forEach(function (el) { el.hidden = state.billing !== 'annual'; });
+      controls.querySelectorAll('button').forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-billing') === state.billing || b.getAttribute('data-currency') === state.currency)); });
+    };
+    controls.addEventListener('click', function (e) {
+      var b = e.target.closest('button'); if (!b) return;
+      if (b.hasAttribute('data-billing')) state.billing = b.getAttribute('data-billing');
+      if (b.hasAttribute('data-currency')) state.currency = b.getAttribute('data-currency');
+      render();
     });
   }
 

@@ -1,4 +1,4 @@
-# [AppName] style guide
+# Presently style guide
 
 ## Tokens
 
