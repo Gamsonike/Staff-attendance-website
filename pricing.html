@@ -30,6 +30,7 @@
   <link rel="stylesheet" href="styles.css">
   <script>(function(){var d=document.documentElement;d.className+=' js';try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')d.setAttribute('data-theme',t)}catch(e){}})();</script>
   <script defer src="site.js"></script>
+  <script defer src="particles.js"></script>
 </head><body>
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
@@ -49,13 +50,16 @@
     </nav>
   </header>
   <main id="main">
-    <section class="section" aria-labelledby="pricing-title">
+    <section class="page-hero on-hero" aria-labelledby="pricing-title">
+      <div class="pbg pbg-cta" data-particle-bg="cta" data-preset="subtle" aria-hidden="true"></div>
+      <div class="wrap center">
+        <span class="kicker">Simple, transparent pricing</span>
+        <h1 id="pricing-title">A plan for your people.</h1>
+        <p class="lead">Only pay for active staff. No hidden surprises. Every plan includes the full app; plans differ by team size and the help you get.</p>
+      </div>
+    </section>
+    <section class="section section-plans" aria-label="Plans and prices">
       <div class="wrap">
-        <div class="center">
-          <span class="kicker">Simple, transparent pricing</span>
-          <h1 id="pricing-title">A plan for your people.</h1>
-          <p class="lead">Only pay for active staff. No hidden surprises. Every plan includes the full app; plans differ by team size and the help you get.</p>
-        </div>
 
         <div class="price-controls">
           <div class="segmented" role="group" aria-label="Billing period">
@@ -201,6 +205,7 @@
     </section>
   </main>
   <footer class="site-footer">
+    <div class="pbg pbg-footer" data-particle-bg="footer" data-preset="subtle" aria-hidden="true"></div>
     <div class="wrap">
       <div class="footer-grid">
         <div>

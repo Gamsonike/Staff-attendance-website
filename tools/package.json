@@ -7,7 +7,8 @@
     "capture": "node capture.js",
     "assets": "node make-assets.js",
     "config": "node apply-config.js",
-    "check": "node check-site.js"
+    "check": "node check-site.js",
+    "hero": "node build-hero.js"
   },
   "devDependencies": {
     "playwright-core": "1.65.1"

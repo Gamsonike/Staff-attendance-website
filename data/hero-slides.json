@@ -1,0 +1,68 @@
+{
+  "_readme": "Homepage hero slides. Edit here, then run: cd tools && npm run hero (rewrites the slider inside index.html). Only claim what FEATURES.md marks as Built. Fields: id; eyebrow (sentence case, shown in capitals); headline + accent (the accent part is shown in olive-gold); text; note (optional line under the button); link (optional secondary link); visual.layout = pair (laptop + small phone) | phone (smaller laptop + large phone) | laptop; visual.laptop / visual.phone = a screenshot name from images/screens/manifest.json without -light/-dark. A name that does not exist yet falls back to a placeholder and is listed as missing.",
+  "slides": [
+    {
+      "id": "attendance",
+      "eyebrow": "Staff attendance for offices and institutions",
+      "headline": "Know who is in, and when,",
+      "accent": "without the paper register.",
+      "text": "Staff scan a QR code at your entrance with their own phone to sign in and out. Managers see who is present, late or absent as it happens.",
+      "note": "Runs on your own server. Screens show a fictional demo company.",
+      "visual": { "layout": "pair", "laptop": "dashboard", "phone": "phone-confirm" }
+    },
+    {
+      "id": "entrance-qr",
+      "eyebrow": "Entrance QR check-in",
+      "headline": "One scan to sign in.",
+      "accent": "One scan to sign out.",
+      "text": "Display a QR code at the door. Staff scan it with their phone camera, or type the 6-digit code, and they are signed in within seconds. No extra hardware for staff, no queues.",
+      "link": { "label": "See this feature", "href": "#how-it-works" },
+      "visual": { "layout": "phone", "laptop": "entrance", "phone": "phone-confirm" }
+    },
+    {
+      "id": "live-dashboard",
+      "eyebrow": "Live dashboard",
+      "headline": "See your whole team",
+      "accent": "at a glance.",
+      "text": "Present, absent, late and working now, with the attendance split for any day and shift. It refreshes every 15 seconds.",
+      "link": { "label": "See this feature", "href": "#features" },
+      "visual": { "layout": "laptop", "laptop": "dashboard" }
+    },
+    {
+      "id": "shifts-roster",
+      "eyebrow": "Shifts and roster",
+      "headline": "Plan every shift,",
+      "accent": "cover every gap.",
+      "text": "Build rosters by department, assign shifts and let the system measure lateness against each person's own shift.",
+      "link": { "label": "See this feature", "href": "#features" },
+      "visual": { "layout": "laptop", "laptop": "roster" }
+    },
+    {
+      "id": "corrections",
+      "eyebrow": "Corrections and approvals",
+      "headline": "Forgot to sign out?",
+      "accent": "Fix it with a request.",
+      "text": "Staff submit corrections from their phone, managers approve or decline, and every change is recorded.",
+      "link": { "label": "See this feature", "href": "#features" },
+      "visual": { "layout": "pair", "laptop": "corrections", "phone": "phone-corrections" }
+    },
+    {
+      "id": "reports",
+      "eyebrow": "Reports and monthly view",
+      "headline": "Attendance reports",
+      "accent": "you can use for payroll.",
+      "text": "Monthly attendance by person and department, with hours, late days and overtime. Download it as CSV, Excel or PDF when payroll closes.",
+      "link": { "label": "See this feature", "href": "#features" },
+      "visual": { "layout": "laptop", "laptop": "monthly" }
+    },
+    {
+      "id": "accountability",
+      "eyebrow": "Control and accountability",
+      "headline": "Know who changed what,",
+      "accent": "and when.",
+      "text": "Four roles with department scope, two-step login for admins and HR, and a full audit log. Runs on your own server.",
+      "link": { "label": "See this feature", "href": "#security" },
+      "visual": { "layout": "laptop", "laptop": "audit" }
+    }
+  ]
+}

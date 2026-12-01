@@ -30,6 +30,7 @@
   <link rel="stylesheet" href="styles.css">
   <script>(function(){var d=document.documentElement;d.className+=' js';try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')d.setAttribute('data-theme',t)}catch(e){}})();</script>
   <script defer src="site.js"></script>
+  <script defer src="particles.js"></script>
 </head><body>
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
@@ -49,10 +50,16 @@
     </nav>
   </header>
   <main id="main">
-    <article class="section"><div class="wrap legal">
-      <span class="kicker">Legal</span>
-      <h1>Terms</h1>
-      <p class="muted">Draft version <span class="placeholder">[date]</span>. Applies to <span class="placeholder">[legal name of the company]</span> ("we", "us").</p>
+    <article>
+      <header class="page-hero on-hero">
+        <div class="pbg pbg-band" data-particle-bg="band" data-preset="subtle" aria-hidden="true"></div>
+        <div class="wrap legal">
+          <span class="kicker">Legal</span>
+          <h1>Terms</h1>
+          <p class="muted">Draft version <span class="placeholder">[date]</span>. Applies to <span class="placeholder">[legal name of the company]</span> ("we", "us").</p>
+        </div>
+      </header>
+      <div class="section"><div class="wrap legal">
       <div class="card card-warn banner" role="note"><p style="margin:0"><strong>Template for legal review: not legal advice.</strong> This page is a starting draft written without a lawyer. Text in highlighted brackets must be completed, and the whole page must be reviewed by a qualified lawyer before it is published or relied on.</p></div>
 
       <h2>1. About these terms</h2>
@@ -69,9 +76,11 @@
       <p><span class="placeholder">[Governing law and courts, e.g. the laws of Ghana.]</span></p>
       <h2>7. Contact</h2>
       <p><span class="placeholder">[Contact details]</span>.</p>
-    </div></article>
+      </div></div>
+    </article>
   </main>
   <footer class="site-footer">
+    <div class="pbg pbg-footer" data-particle-bg="footer" data-preset="subtle" aria-hidden="true"></div>
     <div class="wrap">
       <div class="footer-grid">
         <div>

@@ -22,7 +22,7 @@ for (const p of pages) {
   for (const m of html.matchAll(/\scontent="(https?:[^"]+)"/g)) refs.push(m[1]);
   for (const m of html.matchAll(/\ssrcset="([^"]+)"/g)) for (const s of m[1].split(',')) refs.push(s.trim().split(/\s+/)[0]);
   for (const r of refs) {
-    if (/^mailto:/.test(r)) continue;
+    if (/^(mailto|data):/.test(r)) continue;
     if (/^https?:\/\//.test(r)) { if (!r.startsWith(cfg.siteUrl) && !r.startsWith('https://schema.org')) external.add(p + ' -> ' + r); continue; }
     if (!/^[#./a-z0-9_-]/i.test(r) || r.includes(' ') || /^\d/.test(r) || !/[./#]/.test(r)) continue;   // meta content values etc.
     if (r.startsWith('0;')) continue;
@@ -31,6 +31,7 @@ for (const p of pages) {
     else if (hash && target.endsWith('.html') && !ids[target].has(hash)) bad(`${p}: no #${hash} in ${target}`);
   }
 }
+try { if (!require('./build-hero').check()) bad('index.html hero is out of date with data/hero-slides.json: cd tools && npm run hero'); else console.log('  Hero slider matches data/hero-slides.json.'); } catch (e) { bad('hero slider: ' + e.message); }
 if (external.size) { console.log('  Requests to other websites:'); for (const e of external) console.log('   ', e); fails++; } else console.log('  No requests to other websites.');
 
 // ---------- contrast ----------
@@ -53,6 +54,12 @@ const pairs = [
   // forest bands (hero, footer, step numbers, "Available" badge): same in both themes
   ['hero heading', '#FFFFFF', '#0F3D2A', 4.5], ['hero text (muted)', '#B6C8BC', '#0F3D2A', 4.5], ['hero text on darkest', '#B6C8BC', '#0A2219', 4.5],
   ['hero kicker / accent', '#B3B349', '#0F3D2A', 4.5], ['hero button text', '#0B1A12', '#B3B349', 4.5], ['footer link', '#EAF2EC', '#0A2219', 4.5], ['badge text', '#EAF2EC', '#0F3D2A', 4.5],
+  // particle background (styles.css .pbg): averaged worst case under text = base or glow + a full halftone dot + grain + 2% particles, scrim not counted
+  ['hero heading over particles', '#FFFFFF', '#1F4938', 4.5], ['hero text over particles', '#B6C8BC', '#1F4938', 4.5], ['hero kicker over particles', '#B3B349', '#1F4938', 4.5],
+  ['footer text over particles', '#B6C8BC', '#234B39', 4.5], ['footer link over particles', '#EAF2EC', '#234B39', 4.5],
+  // light-section texture (styles.css .section::before): worst point = corner glow peak with a halftone dot on top
+  ['light muted on textured panel', '#45574C', '#D6DECC', 4.5], ['light link on textured panel', '#1A5632', '#D6DECC', 4.5], ['light kicker on textured panel', '#5E5E10', '#D6DECC', 4.5],
+  ['dark muted on textured panel', '#A8BCAF', '#213626', 4.5], ['dark link on textured panel', '#D4D47A', '#213626', 4.5],
 ];
 for (const [name, fg, bg, min] of pairs) { const r = ratio(fg, bg); if (r < min) bad(`${name}: ${r.toFixed(2)}:1 (needs ${min}:1)`); else console.log(`  ok ${r.toFixed(2).padStart(5)}:1  ${name}`); }
 

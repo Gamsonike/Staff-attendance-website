@@ -8,6 +8,7 @@ npm install          # once: playwright-core (about 14 MB). It drives the Micros
 npm run capture      # rebuild the demo database, start the app on port 3107, retake every screenshot into ../images/screens
 npm run assets       # favicons and the social share image (../images/og-image.jpg)
 npm run config       # apply ../site.config.json (app name, site address, contact email) to every page, then run assets
+npm run hero         # rebuild the homepage hero slider in ../index.html from ../data/hero-slides.json
 npm run check        # links, third-party requests, contrast, sideways scrolling at 320-1920 px, keyboard order
 npm run demo-db      # only the fictional demo database (written to %TEMP%\attendance-demo\demo.db)
 ```

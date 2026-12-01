@@ -30,6 +30,8 @@
   <link rel="stylesheet" href="styles.css">
   <script>(function(){var d=document.documentElement;d.className+=' js';try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')d.setAttribute('data-theme',t)}catch(e){}})();</script>
   <script defer src="site.js"></script>
+  <script defer src="particles.js"></script>
+  <script defer src="hero-slider.js"></script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Presently","url":"https://www.example.com/","applicationCategory":"BusinessApplication","applicationSubCategory":"Staff attendance","operatingSystem":"Self-hosted server: Node.js 20 or later, or Docker. Staff use any modern phone browser.","description":"Self-hosted staff attendance: staff sign in and out by scanning a rotating QR code at the entrance with their own phone. Live dashboard, shifts and rosters, corrections, audit log and CSV, Excel and PDF reports.","featureList":["Rotating QR code sign-in and sign-out","Live attendance dashboard","Late, overtime and missing sign-out flags","Departments, shifts and weekly roster","Correction requests with approval","CSV, Excel and PDF reports","Four roles with manager department scope","Two-step login for admin and HR accounts","Audit log","Light and dark theme"],"screenshot":"https://www.example.com/images/screens/dashboard-light-1440.webp"}</script>
 </head><body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -51,19 +53,108 @@
   </header>
   <main id="main">
     <section class="hero on-hero" aria-labelledby="hero-title">
-      <div class="wrap hero-grid">
-        <div>
-          <span class="kicker">Staff attendance for offices and institutions</span>
-          <h1 id="hero-title">Know who is in, and when, <em>without the paper register.</em></h1>
-          <p class="lead">Staff scan a QR code at your entrance with their own phone to sign in and out. Managers see who is present, late or absent as it happens.</p>
-          <div class="hero-actions"><a class="button button-primary" href="#contact">Request a demo</a></div>
-          <p class="hero-note">Runs on your own server. Screens show a fictional demo company.</p>
+      <div class="pbg pbg-hero" data-particle-bg="hero" data-preset="balanced" aria-hidden="true"></div>
+      <!-- hero-slider:start (generated from data/hero-slides.json by tools/build-hero.js: edit the JSON, then run "cd tools && npm run hero") -->
+      <div class="wrap hero-slider" id="hero-slider" role="region" aria-roledescription="carousel" aria-label="Product features">
+      <div class="hero-slides" id="hero-slides" aria-live="off">
+        <div class="hero-grid hero-slide is-active" id="hero-slide-1" data-slide-id="attendance" role="group" aria-roledescription="slide" aria-label="1 of 7">
+          <div class="hero-copy">
+            <span class="kicker">Staff attendance for offices and institutions</span>
+            <h1 id="hero-title" class="hero-title">Know who is in, and when, <em>without the paper register.</em></h1>
+            <p class="lead">Staff scan a QR code at your entrance with their own phone to sign in and out. Managers see who is present, late or absent as it happens.</p>
+            <div class="hero-actions"><a class="button button-primary" href="#contact" data-hero-cta>Request a demo</a></div>
+            <p class="hero-note">Runs on your own server. Screens show a fictional demo company.</p>
+          </div>
+          <div class="hero-visual hero-visual-pair">
+            <div class="device device-laptop"><div class="screen"><picture class="shot-light"><source type="image/webp" srcset="images/screens/dashboard-light-720.webp 720w, images/screens/dashboard-light-1440.webp 1440w" sizes="(max-width: 900px) calc(100vw - 4rem), 640px"><img src="images/screens/dashboard-light.png" width="720" height="450" alt="Live attendance dashboard for a fictional company: present, absent, late and working-now counts, attendance ledger and charts" fetchpriority="high" loading="eager" decoding="async"></picture><picture class="shot-dark"><source type="image/webp" srcset="images/screens/dashboard-dark-720.webp 720w, images/screens/dashboard-dark-1440.webp 1440w" sizes="(max-width: 900px) calc(100vw - 4rem), 640px"><img src="images/screens/dashboard-dark.png" width="720" height="450" alt="Live attendance dashboard for a fictional company: present, absent, late and working-now counts, attendance ledger and charts" loading="lazy" decoding="async"></picture></div></div>
+            <div class="device device-phone"><div class="screen"><picture class="shot-light"><source type="image/webp" srcset="images/screens/phone-confirm-light-390.webp 390w, images/screens/phone-confirm-light-780.webp 780w" sizes="170px"><img src="images/screens/phone-confirm-light.png" width="390" height="844" alt="Phone screen confirming a successful sign-in with the time" loading="eager" decoding="async"></picture><picture class="shot-dark"><source type="image/webp" srcset="images/screens/phone-confirm-dark-390.webp 390w, images/screens/phone-confirm-dark-780.webp 780w" sizes="170px"><img src="images/screens/phone-confirm-dark.png" width="390" height="844" alt="Phone screen confirming a successful sign-in with the time" loading="lazy" decoding="async"></picture></div></div>
+          </div>
         </div>
-        <div class="hero-visual">
-          <div class="device device-laptop"><div class="screen"><picture class="shot-light"><source type="image/webp" srcset="images/screens/dashboard-light-720.webp 720w, images/screens/dashboard-light-1440.webp 1440w" sizes="(max-width: 900px) calc(100vw - 4rem), 640px"><img src="images/screens/dashboard-light.png" width="720" height="450" alt="Live attendance dashboard for a fictional company: present, absent, late and working-now counts, attendance ledger and charts" fetchpriority="high" loading="eager" decoding="async"></picture><picture class="shot-dark"><source type="image/webp" srcset="images/screens/dashboard-dark-720.webp 720w, images/screens/dashboard-dark-1440.webp 1440w" sizes="(max-width: 900px) calc(100vw - 4rem), 640px"><img src="images/screens/dashboard-dark.png" width="720" height="450" alt="Live attendance dashboard for a fictional company: present, absent, late and working-now counts, attendance ledger and charts" loading="lazy" decoding="async"></picture></div></div>
-          <div class="device device-phone"><div class="screen"><picture class="shot-light"><source type="image/webp" srcset="images/screens/phone-confirm-light-390.webp 390w, images/screens/phone-confirm-light-780.webp 780w" sizes="170px"><img src="images/screens/phone-confirm-light.png" width="390" height="844" alt="Phone screen confirming a successful sign-in with the time" loading="eager" decoding="async"></picture><picture class="shot-dark"><source type="image/webp" srcset="images/screens/phone-confirm-dark-390.webp 390w, images/screens/phone-confirm-dark-780.webp 780w" sizes="170px"><img src="images/screens/phone-confirm-dark.png" width="390" height="844" alt="Phone screen confirming a successful sign-in with the time" loading="lazy" decoding="async"></picture></div></div>
+        <div class="hero-grid hero-slide" id="hero-slide-2" data-slide-id="entrance-qr" role="group" aria-roledescription="slide" aria-label="2 of 7" aria-hidden="true" inert>
+          <div class="hero-copy">
+            <span class="kicker">Entrance QR check-in</span>
+            <h2 class="hero-title">One scan to sign in. <em>One scan to sign out.</em></h2>
+            <p class="lead">Display a QR code at the door. Staff scan it with their phone camera, or type the 6-digit code, and they are signed in within seconds. No extra hardware for staff, no queues.</p>
+            <div class="hero-actions"><a class="button button-primary" href="#contact" data-hero-cta>Request a demo</a><a class="hero-link" href="#how-it-works">See this feature</a></div>
+          </div>
+          <div class="hero-visual hero-visual-phone">
+            <div class="device device-laptop"><div class="screen"><picture class="shot-light"><source type="image/webp" data-srcset="images/screens/entrance-light-590.webp 590w, images/screens/entrance-light-1180.webp 1180w" sizes="(max-width: 900px) calc(100vw - 4rem), 640px"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-src="images/screens/entrance-light.png" width="590" height="410" style="aspect-ratio: 590 / 410" alt="Entrance display showing the rotating QR code and the 6-digit code that changes every 45 seconds" loading="lazy" decoding="async"></picture><picture class="shot-dark"><source type="image/webp" data-srcset="images/screens/entrance-dark-590.webp 590w, images/screens/entrance-dark-1180.webp 1180w" sizes="(max-width: 900px) calc(100vw - 4rem), 640px"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-src="images/screens/entrance-dark.png" width="590" height="410" style="aspect-ratio: 590 / 410" alt="Entrance display showing the rotating QR code and the 6-digit code that changes every 45 seconds" loading="lazy" decoding="async"></picture></div></div>
+            <div class="device device-phone"><div class="screen"><picture class="shot-light"><source type="image/webp" data-srcset="images/screens/phone-confirm-light-390.webp 390w, images/screens/phone-confirm-light-780.webp 780w" sizes="(max-width: 900px) 34vw, 220px"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-src="images/screens/phone-confirm-light.png" width="390" height="844" style="aspect-ratio: 390 / 844" alt="Phone screen confirming a successful sign-in with the time" loading="lazy" decoding="async"></picture><picture class="shot-dark"><source type="image/webp" data-srcset="images/screens/phone-confirm-dark-390.webp 390w, images/screens/phone-confirm-dark-780.webp 780w" sizes="(max-width: 900px) 34vw, 220px"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-src="images/screens/phone-confirm-dark.png" width="390" height="844" style="aspect-ratio: 390 / 844" alt="Phone screen confirming a successful sign-in with the time" loading="lazy" decoding="async"></picture></div></div>
+          </div>
+        </div>
+        <div class="hero-grid hero-slide" id="hero-slide-3" data-slide-id="live-dashboard" role="group" aria-roledescription="slide" aria-label="3 of 7" aria-hidden="true" inert>
+          <div class="hero-copy">
+            <span class="kicker">Live dashboard</span>
+            <h2 class="hero-title">See your whole team <em>at a glance.</em></h2>
+            <p class="lead">Present, absent, late and working now, with the attendance split for any day and shift. It refreshes every 15 seconds.</p>
+            <div class="hero-actions"><a class="button button-primary" href="#contact" data-hero-cta>Request a demo</a><a class="hero-link" href="#features">See this feature</a></div>
+          </div>
+          <div class="hero-visual hero-visual-laptop">
+            <div class="device device-laptop"><div class="screen"><picture class="shot-light"><source type="image/webp" data-srcset="images/screens/dashboard-light-720.webp 720w, images/screens/dashboard-light-1440.webp 1440w" sizes="(max-width: 900px) calc(100vw - 4rem), 640px"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-src="images/screens/dashboard-light.png" width="720" height="450" style="aspect-ratio: 720 / 450" alt="Live attendance dashboard for a fictional company: present, absent, late and working-now counts, attendance ledger and charts" loading="lazy" decoding="async"></picture><picture class="shot-dark"><source type="image/webp" data-srcset="images/screens/dashboard-dark-720.webp 720w, images/screens/dashboard-dark-1440.webp 1440w" sizes="(max-width: 900px) calc(100vw - 4rem), 640px"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-src="images/screens/dashboard-dark.png" width="720" height="450" style="aspect-ratio: 720 / 450" alt="Live attendance dashboard for a fictional company: present, absent, late and working-now counts, attendance ledger and charts" loading="lazy" decoding="async"></picture></div></div>
+          </div>
+        </div>
+        <div class="hero-grid hero-slide" id="hero-slide-4" data-slide-id="shifts-roster" role="group" aria-roledescription="slide" aria-label="4 of 7" aria-hidden="true" inert>
+          <div class="hero-copy">
+            <span class="kicker">Shifts and roster</span>
+            <h2 class="hero-title">Plan every shift, <em>cover every gap.</em></h2>
+            <p class="lead">Build rosters by department, assign shifts and let the system measure lateness against each person's own shift.</p>
+            <div class="hero-actions"><a class="button button-primary" href="#contact" data-hero-cta>Request a demo</a><a class="hero-link" href="#features">See this feature</a></div>
+          </div>
+          <div class="hero-visual hero-visual-laptop">
+            <div class="device device-laptop"><div class="screen"><picture class="shot-light"><source type="image/webp" data-srcset="images/screens/roster-light-720.webp 720w, images/screens/roster-light-1440.webp 1440w" sizes="(max-width: 900px) calc(100vw - 4rem), 640px"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-src="images/screens/roster-light.png" width="720" height="450" style="aspect-ratio: 720 / 450" alt="Weekly roster showing who works which shift" loading="lazy" decoding="async"></picture><picture class="shot-dark"><source type="image/webp" data-srcset="images/screens/roster-dark-720.webp 720w, images/screens/roster-dark-1440.webp 1440w" sizes="(max-width: 900px) calc(100vw - 4rem), 640px"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-src="images/screens/roster-dark.png" width="720" height="450" style="aspect-ratio: 720 / 450" alt="Weekly roster showing who works which shift" loading="lazy" decoding="async"></picture></div></div>
+          </div>
+        </div>
+        <div class="hero-grid hero-slide" id="hero-slide-5" data-slide-id="corrections" role="group" aria-roledescription="slide" aria-label="5 of 7" aria-hidden="true" inert>
+          <div class="hero-copy">
+            <span class="kicker">Corrections and approvals</span>
+            <h2 class="hero-title">Forgot to sign out? <em>Fix it with a request.</em></h2>
+            <p class="lead">Staff submit corrections from their phone, managers approve or decline, and every change is recorded.</p>
+            <div class="hero-actions"><a class="button button-primary" href="#contact" data-hero-cta>Request a demo</a><a class="hero-link" href="#features">See this feature</a></div>
+          </div>
+          <div class="hero-visual hero-visual-pair">
+            <div class="device device-laptop"><div class="screen"><picture class="shot-light"><source type="image/webp" data-srcset="images/screens/corrections-light-720.webp 720w, images/screens/corrections-light-1440.webp 1440w" sizes="(max-width: 900px) calc(100vw - 4rem), 640px"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-src="images/screens/corrections-light.png" width="720" height="450" style="aspect-ratio: 720 / 450" alt="Corrections waiting for a decision, with the requested times and the reason" loading="lazy" decoding="async"></picture><picture class="shot-dark"><source type="image/webp" data-srcset="images/screens/corrections-dark-720.webp 720w, images/screens/corrections-dark-1440.webp 1440w" sizes="(max-width: 900px) calc(100vw - 4rem), 640px"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-src="images/screens/corrections-dark.png" width="720" height="450" style="aspect-ratio: 720 / 450" alt="Corrections waiting for a decision, with the requested times and the reason" loading="lazy" decoding="async"></picture></div></div>
+            <div class="device device-phone"><div class="screen"><!-- TODO: placeholder. Capture "phone-corrections-light" and "phone-corrections-dark" (390x844 at 2x) into images/screens/ with npm run capture, then run npm run hero. --><picture class="shot-light"><source type="image/webp" data-srcset="images/screens/phone-confirm-light-390.webp 390w, images/screens/phone-confirm-light-780.webp 780w" sizes="170px"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-src="images/screens/phone-confirm-light.png" width="390" height="844" style="aspect-ratio: 390 / 844" alt="Phone screen confirming a successful sign-in with the time" loading="lazy" decoding="async"></picture><picture class="shot-dark"><source type="image/webp" data-srcset="images/screens/phone-confirm-dark-390.webp 390w, images/screens/phone-confirm-dark-780.webp 780w" sizes="170px"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-src="images/screens/phone-confirm-dark.png" width="390" height="844" style="aspect-ratio: 390 / 844" alt="Phone screen confirming a successful sign-in with the time" loading="lazy" decoding="async"></picture></div></div>
+          </div>
+        </div>
+        <div class="hero-grid hero-slide" id="hero-slide-6" data-slide-id="reports" role="group" aria-roledescription="slide" aria-label="6 of 7" aria-hidden="true" inert>
+          <div class="hero-copy">
+            <span class="kicker">Reports and monthly view</span>
+            <h2 class="hero-title">Attendance reports <em>you can use for payroll.</em></h2>
+            <p class="lead">Monthly attendance by person and department, with hours, late days and overtime. Download it as CSV, Excel or PDF when payroll closes.</p>
+            <div class="hero-actions"><a class="button button-primary" href="#contact" data-hero-cta>Request a demo</a><a class="hero-link" href="#features">See this feature</a></div>
+          </div>
+          <div class="hero-visual hero-visual-laptop">
+            <div class="device device-laptop"><div class="screen"><picture class="shot-light"><source type="image/webp" data-srcset="images/screens/monthly-light-720.webp 720w, images/screens/monthly-light-1440.webp 1440w" sizes="(max-width: 900px) calc(100vw - 4rem), 640px"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-src="images/screens/monthly-light.png" width="720" height="450" style="aspect-ratio: 720 / 450" alt="Monthly report with days present, hours, late days, overtime and attendance percentage per person, with CSV, Excel and PDF download buttons" loading="lazy" decoding="async"></picture><picture class="shot-dark"><source type="image/webp" data-srcset="images/screens/monthly-dark-720.webp 720w, images/screens/monthly-dark-1440.webp 1440w" sizes="(max-width: 900px) calc(100vw - 4rem), 640px"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-src="images/screens/monthly-dark.png" width="720" height="450" style="aspect-ratio: 720 / 450" alt="Monthly report with days present, hours, late days, overtime and attendance percentage per person, with CSV, Excel and PDF download buttons" loading="lazy" decoding="async"></picture></div></div>
+          </div>
+        </div>
+        <div class="hero-grid hero-slide" id="hero-slide-7" data-slide-id="accountability" role="group" aria-roledescription="slide" aria-label="7 of 7" aria-hidden="true" inert>
+          <div class="hero-copy">
+            <span class="kicker">Control and accountability</span>
+            <h2 class="hero-title">Know who changed what, <em>and when.</em></h2>
+            <p class="lead">Four roles with department scope, two-step login for admins and HR, and a full audit log. Runs on your own server.</p>
+            <div class="hero-actions"><a class="button button-primary" href="#contact" data-hero-cta>Request a demo</a><a class="hero-link" href="#security">See this feature</a></div>
+          </div>
+          <div class="hero-visual hero-visual-laptop">
+            <div class="device device-laptop"><div class="screen"><picture class="shot-light"><source type="image/webp" data-srcset="images/screens/audit-light-720.webp 720w, images/screens/audit-light-1440.webp 1440w" sizes="(max-width: 900px) calc(100vw - 4rem), 640px"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-src="images/screens/audit-light.png" width="720" height="450" style="aspect-ratio: 720 / 450" alt="Audit log listing who changed what and when, with filters" loading="lazy" decoding="async"></picture><picture class="shot-dark"><source type="image/webp" data-srcset="images/screens/audit-dark-720.webp 720w, images/screens/audit-dark-1440.webp 1440w" sizes="(max-width: 900px) calc(100vw - 4rem), 640px"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-src="images/screens/audit-dark.png" width="720" height="450" style="aspect-ratio: 720 / 450" alt="Audit log listing who changed what and when, with filters" loading="lazy" decoding="async"></picture></div></div>
+          </div>
         </div>
       </div>
+      <div class="hero-controls">
+        <button class="hero-btn hero-pause" type="button" aria-label="Pause slides"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path class="i-pause" d="M9 6v12M15 6v12"/><path class="i-play" d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></button>
+        <div class="hero-dots" role="group" aria-label="Choose a slide">
+          <button class="hero-dot" type="button" aria-controls="hero-slide-1" aria-label="Slide 1 of 7: Staff attendance for offices and institutions" aria-current="true"><span></span></button>
+          <button class="hero-dot" type="button" aria-controls="hero-slide-2" aria-label="Slide 2 of 7: Entrance QR check-in" tabindex="-1"><span></span></button>
+          <button class="hero-dot" type="button" aria-controls="hero-slide-3" aria-label="Slide 3 of 7: Live dashboard" tabindex="-1"><span></span></button>
+          <button class="hero-dot" type="button" aria-controls="hero-slide-4" aria-label="Slide 4 of 7: Shifts and roster" tabindex="-1"><span></span></button>
+          <button class="hero-dot" type="button" aria-controls="hero-slide-5" aria-label="Slide 5 of 7: Corrections and approvals" tabindex="-1"><span></span></button>
+          <button class="hero-dot" type="button" aria-controls="hero-slide-6" aria-label="Slide 6 of 7: Reports and monthly view" tabindex="-1"><span></span></button>
+          <button class="hero-dot" type="button" aria-controls="hero-slide-7" aria-label="Slide 7 of 7: Control and accountability" tabindex="-1"><span></span></button>
+        </div>
+        <button class="hero-btn hero-prev" type="button" aria-controls="hero-slides" aria-label="Previous slide"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button>
+        <button class="hero-btn hero-next" type="button" aria-controls="hero-slides" aria-label="Next slide"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></button>
+      </div>
+      </div>
+      <!-- hero-slider:end -->
     </section>
 
     <section class="section" id="how-it-works" aria-labelledby="how-title">
@@ -287,6 +378,7 @@
     </section>
   </main>
   <footer class="site-footer">
+    <div class="pbg pbg-footer" data-particle-bg="footer" data-preset="subtle" aria-hidden="true"></div>
     <div class="wrap">
       <div class="footer-grid">
         <div>

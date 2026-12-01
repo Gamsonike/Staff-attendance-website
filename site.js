@@ -74,5 +74,29 @@
     });
   }
 
+  // ---- scroll reveal: cards and section headings fade and rise in once as they come into view.
+  //      Nothing is hidden without this script, for reduced motion, or for anything already on screen when the page opens. ----
+  var still = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (!still && 'IntersectionObserver' in window) {
+    var SEL = 'main .section .center, .step, .audience, .grid-2 > *, .grid-3 > *, .plan, .check-list.card, .faq details, .contact-grid > *, .table-scroll, .addon, .price-footnote';
+    var items = [].slice.call(document.querySelectorAll(SEL)).filter(function (el) { return !el.closest('.legal, .page-hero'); });
+    var vh = window.innerHeight, tops = items.map(function (el) { return el.getBoundingClientRect().top; });   // read everything first, then write
+    var seen = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (!e.isIntersecting) return;
+        var el = e.target, done = function () { el.classList.remove('reveal', 'is-in'); el.style.removeProperty('--i'); };
+        seen.unobserve(el);
+        el.classList.add('is-in');
+        setTimeout(done, 1400);   // after the transition: back to plain styles, so hover effects apply normally
+      });
+    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.12 });
+    items.forEach(function (el, i) {
+      if (tops[i] < vh) return;
+      el.style.setProperty('--i', String(Math.min([].indexOf.call(el.parentElement.children, el), 4)));
+      el.classList.add('reveal');
+      seen.observe(el);
+    });
+  }
+
   var y = document.getElementById('year'); if (y) y.textContent = String(new Date().getFullYear());
 })();

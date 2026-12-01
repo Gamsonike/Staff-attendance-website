@@ -29,6 +29,11 @@ The site uses the app's default brand colours (forest base `#0F3D2A`, olive-gold
 - **Screenshot pairs.** Each screenshot appears twice, as `.shot-light` and `.shot-dark`, and only the one for the current theme is shown.
 - **Forms.** Visible labels, 48px fields and a clear focus ring.
 - **Motion.** Minimal, and switched off when the device asks for reduced motion.
+- **Particle background (`.pbg`, `particles.js`).** Dark bands only (hero, a CTA band, footer): forest gradient, faint halftone dots, a dotted ribbon of particles, vignette and grain. Colours are the `--pbg-*` variables in `styles.css`. Tune with `data-preset` (`subtle`, `balanced`, `dramatic`) or `data-intensity` (0 to 1). The footer is drawn once and never animates. Never used on light sections.
+- **Page header band (`.page-hero`).** Pricing and the legal pages open on a short forest band with the particle background (`cta` variant when centred, `band` when left-aligned).
+- **Light-section texture.** Every `.section` has faint halftone dots and a soft olive-gold glow in one corner (top-right, then bottom-left on alternate sections), set by `--tex-dot` and `--tex-glow`.
+- **Homepage hero slider.** Slide content lives only in `data/hero-slides.json`. After editing it, run `cd tools && npm run hero` to rewrite the slider in `index.html` (`npm run check` fails if you forget). The timing is `SLIDE_DURATION_MS` at the top of `hero-slider.js`. Slide 1 is the original hero and is what shows without JavaScript.
+- **Scroll reveal and hover.** `site.js` fades and lifts cards, steps and section headings in once as they scroll into view (never anything already on screen), and cards lift slightly on hover. Both are off for reduced motion, and nothing is hidden without JavaScript.
 
 ## Content rules
 
